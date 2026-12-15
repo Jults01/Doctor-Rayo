@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Compra, vende o repara tu celular | Doctor Rayo</title>
-  <meta name="description" content="Doctor Rayo es tu sitio ideal para comprar, vender o reparar celulares en Bogotá. Servicio técnico a domicilio con garantía, compra y venta segura de celulares.">
-  <link rel="canonical" href="https://www.doctorrayo.com/">
+  <title>Compra, vende o repara tu celular en Bogotá | Doctor Rayo</title>
+  <meta name="description" content="Compra celulares nuevos y usados con garantía, vende tu iPhone con pago al instante o repara tu celular a domicilio en Bogotá. Cotiza por WhatsApp.">
+  <link rel="canonical" href="https://doctorrayo.com/">
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -19,11 +19,45 @@
     gtag('config', 'AW-11319781557'); 
     gtag('config', 'G-NLTGJHPMWC');   
   </script>
+  <!-- Datos del negocio para Google: el mismo @id que usa renueva.html -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobilePhoneStore",
+    "@id": "https://doctorrayo.com/#negocio",
+    "name": "Doctor Rayo",
+    "url": "https://doctorrayo.com/",
+    "description": "Compra, venta y reparación de celulares en Bogotá. Reparación a domicilio con garantía.",
+    "telephone": "+57 304 6486740",
+    "email": "contacto@doctorrayo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 160 # 60-07",
+      "addressLocality": "Bogotá",
+      "addressRegion": "Bogotá D.C.",
+      "addressCountry": "CO"
+    },
+    "hasMap": "https://www.google.com/maps?cid=4271265893862856095",
+    "sameAs": [
+      "https://www.instagram.com/docrayo",
+      "https://www.google.com/maps?cid=4271265893862856095"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    ],
+    "logo": "https://doctorrayo.com/apple-touch-icon.png"
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/index.css?v=3.3">
+  <link rel="stylesheet" href="css/index.css?v=3.4">
 </head>
 <body>
   <header class="main-header">
@@ -31,7 +65,7 @@
       <div class="header-wrapper">
         <div class="logo">
           <a href="index.html" aria-label="Inicio Doctor Rayo">
-            <h1>Doctor Rayo</h1>
+            <span class="logo-text">Doctor Rayo</span>
           </a>
         </div>
         <nav class="header-nav" aria-label="Navegación principal">
@@ -47,7 +81,7 @@
   <main>
     <section class="hero-kavak" role="banner">
       <div class="hero-content">
-        <h2 class="hero-title">Compra, vende o repara tu celular</h2>
+        <h1 class="hero-title">Compra, vende o repara tu celular en Bogotá</h1>
         <p class="hero-subtitle">La mejor solución para tus dispositivos móviles</p>
         <div class="hero-buttons">
           <a href="comprar.html" class="hero-button">Compra</a>
@@ -107,7 +141,7 @@
     <section class="shelf" aria-label="Celulares disponibles">
       <div class="container">
         <div class="shelf-head">
-          <h2>Celulares disponibles</h2>
+          <h2>Celulares nuevos y usados disponibles</h2>
           <a class="shelf-ver-todo" href="comprar.html">Explorar todos los equipos →</a>
         </div>
         <div class="marketplace-grid" id="marketplace-track" aria-live="polite"></div>
@@ -349,18 +383,17 @@
         });
       });
       var shelfData = [
-        { id: 101, name: 'iPhone 17 Pro Max', specs: '256GB • Naranja Cosmico', priceFrom: '$6.100.000', price: '$5.790.000', img: 'img/iphone17promax.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
-        { id: 108, name: 'iPhone 17 Pro', specs: '256GB • Azul intenso', priceFrom: '$5.600.000', price: '$5.350.000', img: 'img/iphone17pro.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
-        { id: 110, name: 'iPhone 15 Pro Max', specs: '256GB • Azul', priceFrom: '$3.290.000', price: '$3.150.000', img: 'img/iphone15promax.png', estado: 'Usado', detalles: { bateria: '89%' } },
-        { id: 109, name: 'iPhone 17', specs: '256GB', priceFrom: '$4.200.000', price: '$3.990.000', img: 'img/iphone17.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
-        { id: 102, name: 'iPhone 15 Pro', specs: '256GB • Titanio Natural', priceFrom: '$3.290.000', price: '$2.890.000', img: 'img/iphone15pro.png', estado: 'Como nuevo', detalles: { bateria: '100%' } }
+        { id: 101, name: 'iPhone 17 Pro Max', specs: '256GB • Naranja Cosmico', price: '$5.790.000', img: 'img/iphone17promax.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
+        { id: 108, name: 'iPhone 17 Pro', specs: '256GB • Azul intenso', price: '$5.350.000', img: 'img/iphone17pro.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
+        { id: 110, name: 'iPhone 15 Pro Max', specs: '256GB • Azul', price: '$3.150.000', img: 'img/iphone15promax.png', estado: 'Usado', detalles: { bateria: '89%' } },
+        { id: 109, name: 'iPhone 17', specs: '256GB', price: '$3.990.000', img: 'img/iphone17.png', estado: 'Nuevo', detalles: { bateria: '100%' } },
+        { id: 102, name: 'iPhone 15 Pro', specs: '256GB • Titanio Natural', price: '$2.890.000', img: 'img/iphone15pro.png', estado: 'Como nuevo', detalles: { bateria: '100%' } }
       ];
       var track = document.getElementById('marketplace-track');
       if (track) {
         track.innerHTML = shelfData.slice(0, 4).map(function(p) {
           var cap = p.specs ? p.specs.split(' • ')[0] : '128GB';
           var bat = (p.detalles && p.detalles.bateria) ? p.detalles.bateria : 'Excelente';
-          var priceOld = p.priceFrom ? '<span class="price-old">' + p.priceFrom + '</span>' : '';
           var mensajeWpp = encodeURIComponent("Hola Doctor Rayo, me interesa el " + p.name + " de " + p.price + ". ¿Aún lo tienes disponible?");
           return '<div class="product-card">' +
             '<div class="product-badge badge-excellent">' + p.estado + '</div>' +
@@ -371,7 +404,7 @@
                 '<span class="spec-item"><i class="fas fa-hdd"></i> ' + cap + '</span>' +
                 '<span class="spec-item spec-battery"><i class="fas fa-battery-full"></i> ' + bat + '</span>' +
               '</div>' +
-              '<div class="product-price-container">' + priceOld + '<span class="price-current">' + p.price + '</span></div>' +
+              '<div class="product-price-container"><span class="price-current">' + p.price + '</span></div>' +
               '<div class="trust-seal"><i class="fas fa-check-circle"></i> 100% Funcional y Garantizado</div>' +
             '</div>' +
             '<a href="https://wa.me/573046486740?text=' + mensajeWpp + '" target="_blank" class="product-btn"><i class="fab fa-whatsapp"></i> Me Interesa</a>' +
