@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- ========== SEO BÁSICO ========== -->
-  <title>Vende tu iPhone usado en Bogotá | Doctor Rayo</title>
-  <meta name="description" content="Compramos tu iPhone usado del 12 al 17 Pro Max o lo recibes en plan retoma. Cotiza gratis por WhatsApp, pago en efectivo o transferencia. Bogotá y envíos.">
+  <title>¿Dónde vender tu iPhone usado en Bogotá? | Doctor Rayo</title>
+  <meta name="description" content="Compramos tu iPhone usado del 12 al 17 Pro Max o lo recibimos como parte de pago en plan retoma. Oferta por WhatsApp y pago al entregar. Bogotá y envíos.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <!-- Dirección principal confirmada (18 nov 2026): https://doctorrayo.com/renueva.html (sin www).
        Debe ser la MISMA en esta etiqueta, en sitemap.xml y en la URL final de Google Ads. -->
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Doctor Rayo">
-  <meta property="og:title" content="Vende tu iPhone usado | Doctor Rayo">
+  <meta property="og:title" content="¿Dónde vender tu iPhone usado en Bogotá? | Doctor Rayo">
   <meta property="og:description" content="Del iPhone 12 al 17 Pro Max. Cotiza en minutos por WhatsApp y recibe tu pago al entregar.">
   <meta property="og:url" content="https://doctorrayo.com/renueva.html">
   <meta property="og:image" content="https://doctorrayo.com/img/og-vender-iphone-usado.jpg">
@@ -25,7 +25,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="iPhone usado en la mano, listo para vender">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vende tu iPhone usado | Doctor Rayo">
+  <meta name="twitter:title" content="¿Dónde vender tu iPhone usado en Bogotá? | Doctor Rayo">
   <meta name="twitter:description" content="Del iPhone 12 al 17 Pro Max. Cotiza en minutos por WhatsApp y recibe tu pago al entregar.">
   <meta name="twitter:image" content="https://doctorrayo.com/img/og-vender-iphone-usado.jpg">
 
@@ -151,7 +151,7 @@
           },
           {
             "@type": "Question",
-            "name": "¿Cuánto me dan por mi iPhone?",
+            "name": "¿En cuánto puedo vender mi iPhone usado?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Depende del modelo, la capacidad, la batería y el estado. Llena el formulario y en minutos te enviamos la oferta por WhatsApp, sin compromiso."
@@ -175,10 +175,10 @@
           },
           {
             "@type": "Question",
-            "name": "¿Cómo funciona el plan retoma?",
+            "name": "¿Reciben mi iPhone como parte de pago?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Revisamos tu iPhone y te hacemos una oferta según nuestro inventario. Puedes cambiarlo por uno mejor pagando la diferencia, o por uno de menor valor y llevarte dinero extra."
+              "text": "Sí, con el plan retoma. Revisamos tu iPhone y te hacemos una oferta según nuestro inventario. Puedes cambiarlo por uno mejor pagando la diferencia, o por uno de menor valor y llevarte dinero extra."
             }
           },
           {
@@ -195,6 +195,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Que funcione al 100%. Que esté libre de cuentas: iCloud desvinculado, sin «Buscar mi iPhone». Que no tenga reportes en las bases de datos por hurto, IMEI duplicado ni hurto administrativo. Que no haya sido reparado. Si necesita una reparación, preferimos hacerla nosotros."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo preparo mi iPhone para venderlo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Haz una copia de seguridad de tus fotos y datos. Luego cierra sesión de tu cuenta de Apple en Configuración › [tu nombre] › Cerrar sesión; así se desactiva Buscar mi iPhone y el equipo queda libre de iCloud. Si prefieres, lo hacemos contigo al momento de la entrega."
             }
           },
           {
@@ -262,9 +270,9 @@
          sizes="100vw" width="1200" height="628"
          alt="Persona sosteniendo un iPhone usado para venderlo en Doctor Rayo" fetchpriority="high">
     <div class="hero-overlay">
-      <h1 id="heroTitulo">Compramos tu iPhone usado</h1>
+      <h1 id="heroTitulo">Compramos tu iPhone usado en Bogotá</h1>
       <p>Del iPhone 12 al 17 Pro Max. Cotiza en minutos por WhatsApp y recibe tu pago al entregar.</p>
-      <a href="#cotizar" class="btn btn-whatsapp">Cotizar mi iPhone</a>
+      <a href="#cotizar" class="btn btn-whatsapp" data-evento="click_cotizar" data-ubicacion="hero">Cotizar mi iPhone</a>
     </div>
   </section>
 
@@ -344,12 +352,23 @@
             </div>
 
             <div class="form-group">
+              <label class="main-label" for="zona">¿Desde qué zona nos escribes?</label>
+              <select id="zona" required>
+                <option value="">Elige tu zona</option>
+                <option value="Bogotá">Bogotá</option>
+                <option value="Sabana">Sabana (Chía, Cota, Cajicá, Funza…)</option>
+                <option value="Otra ciudad">Otra ciudad (te compramos por envío)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
               <span class="main-label">¿Qué quieres hacer?</span>
               <div class="tappable-grid">
                 <div class="tappable-item"><input type="radio" name="accion" id="accVender" value="Venderlo" checked><label for="accVender">Venderlo<span>Te pagamos por tu iPhone.</span></label></div>
-                <div class="tappable-item"><input type="radio" name="accion" id="accRetoma" value="Plan retoma"><label for="accRetoma">Plan retoma<span>Cambiarlo por otro equipo.</span></label></div>
+                <div class="tappable-item"><input type="radio" name="accion" id="accRetoma" value="Plan retoma"><label for="accRetoma">Plan retoma<span>Entrégalo como parte de pago.</span></label></div>
               </div>
             </div>
+
 
             <div class="specs-grid">
               <div class="form-group">
@@ -401,7 +420,15 @@
 
           <div id="loaderState" class="loader-container">
             <h3>Abriendo WhatsApp…</h3>
+            <p style="margin:0 0 16px;">Cuando se abra, toca <strong>Enviar ➤</strong> para recibir tu oferta.</p>
             <div class="skeleton-box"></div>
+          </div>
+
+          <!-- Respaldo: si WhatsApp no se abrió (computador, navegador de Instagram/Facebook) o no enviaron el mensaje -->
+          <div id="waRespaldo" style="display:none; text-align:center; padding:10px 0 20px;">
+            <p style="margin:0 0 12px;"><strong>¿No se abrió WhatsApp o no enviaste el mensaje?</strong></p>
+            <a id="waRespaldoLink" class="btn btn-whatsapp" data-evento="click_whatsapp_respaldo" data-ubicacion="formulario" href="https://wa.me/573046486740" target="_blank" rel="noopener">Abrir WhatsApp y enviar mi cotización</a>
+            <p class="form-nota">También puedes escribirnos al 304&nbsp;648&nbsp;6740 con el modelo de tu iPhone.</p>
           </div>
 
           <div class="form-actions" id="formActions">
@@ -461,10 +488,10 @@
           <div class="ubicacion-datos">
             <h3>Dónde estamos</h3>
             <p class="dato">📍 Calle 160 # 60-07, Bogotá</p>
-            <p class="dato">💬 WhatsApp: <a href="https://wa.me/573046486740?text=Hola%20Doctor%20Rayo%2C%20quiero%20vender%20mi%20iPhone%20(web)" target="_blank" rel="noopener">304&nbsp;648&nbsp;6740</a></p>
-            <p class="dato">📞 Línea móvil: <a href="tel:+573015649192">301&nbsp;564&nbsp;9192</a></p>
+            <p class="dato">💬 WhatsApp: <a href="https://wa.me/573046486740?text=Hola%20Doctor%20Rayo%2C%20quiero%20vender%20mi%20iPhone%20(web)" target="_blank" rel="noopener" data-evento="click_whatsapp_contacto" data-ubicacion="donde_estamos">304&nbsp;648&nbsp;6740</a></p>
+            <p class="dato">📞 Línea móvil: <a href="tel:+573015649192" data-evento="click_llamada" data-ubicacion="donde_estamos">301&nbsp;564&nbsp;9192</a></p>
             <p class="dato">🕒 Lunes a sábado, 9 a.&nbsp;m. – 7 p.&nbsp;m. · Domingo cerrado</p>
-            <a class="como-llegar" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle%20160%20%2360-07%2C%20Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar ›</a>
+            <a class="como-llegar" data-evento="click_como_llegar" data-ubicacion="donde_estamos" href="https://www.google.com/maps/dir/?api=1&amp;destination=Calle%20160%20%2360-07%2C%20Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar ›</a>
           </div>
         </div>
       </div>
@@ -474,7 +501,7 @@
   <!-- PLAN RETOMA -->
   <section class="retoma" id="plan-retoma">
     <div class="container">
-      <h2 class="section-title">Plan retoma: entrega tu iPhone y llévate otro</h2>
+      <h2 class="section-title">Plan retoma: entrega tu iPhone como parte de pago</h2>
       <p class="retoma-intro">Revisamos que tu iPhone funcione al 100% y te hacemos una oferta según el inventario que tengamos disponible.</p>
       <div class="retoma-grid">
         <div class="retoma-card">
@@ -488,8 +515,8 @@
       </div>
       <p class="retoma-nota">¿Tienes un iPhone 11? También lo recibimos en el plan retoma.</p>
       <div class="retoma-botones">
-        <a href="#cotizar" class="btn btn-whatsapp" id="btnRetoma">Cotizar mi retoma</a>
-        <a href="comprar.html" class="btn btn-secundario">Ver equipos disponibles</a>
+        <a href="#cotizar" class="btn btn-whatsapp" id="btnRetoma" data-evento="click_cotizar" data-ubicacion="retoma">Cotizar mi retoma</a>
+        <a href="comprar.html" class="btn btn-secundario" data-evento="click_ver_equipos" data-ubicacion="retoma">Ver equipos disponibles</a>
       </div>
     </div>
   </section>
@@ -532,7 +559,7 @@
           <p>En Doctor Rayo, Calle 160 # 60-07, Bogotá. Cotizas por WhatsApp desde esta página. En Bogotá vamos por tu iPhone o lo traes a nuestro punto, y si estás en otra ciudad también te compramos por envío.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Cuánto me dan por mi iPhone?</summary>
+          <summary>¿En cuánto puedo vender mi iPhone usado?</summary>
           <p>Depende del modelo, la capacidad, la batería y el estado. Llena el formulario y en minutos te enviamos la oferta por WhatsApp, sin compromiso.</p>
         </details>
         <details class="faq-item">
@@ -544,8 +571,8 @@
           <p>Ya no lo compramos, pero sí lo recibimos como parte de pago en el plan retoma.</p>
         </details>
         <details class="faq-item">
-          <summary>¿Cómo funciona el plan retoma?</summary>
-          <p>Revisamos tu iPhone y te hacemos una oferta según nuestro inventario (<a href="#plan-retoma">ver plan retoma</a>). Puedes cambiarlo por uno mejor pagando la diferencia, o por uno de menor valor y llevarte dinero extra.</p>
+          <summary>¿Reciben mi iPhone como parte de pago?</summary>
+          <p>Sí, con el plan retoma. Revisamos tu iPhone y te hacemos una oferta según nuestro inventario (<a href="#plan-retoma">ver plan retoma</a>). Puedes cambiarlo por uno mejor pagando la diferencia, o por uno de menor valor y llevarte dinero extra.</p>
         </details>
         <details class="faq-item">
           <summary>¿Cómo me pagan?</summary>
@@ -561,6 +588,10 @@
           </ul>
         </details>
         <details class="faq-item">
+          <summary>¿Cómo preparo mi iPhone para venderlo?</summary>
+          <p>Haz una copia de seguridad de tus fotos y datos. Luego cierra sesión de tu cuenta de Apple en <strong>Configuración › [tu nombre] › Cerrar sesión</strong>; así se desactiva Buscar mi iPhone y el equipo queda libre de iCloud. Si prefieres, lo hacemos contigo al momento de la entrega.</p>
+        </details>
+        <details class="faq-item">
           <summary>¿Compran iPhone fuera de Bogotá?</summary>
           <p>Sí. Compramos y hacemos envíos a otras ciudades; las condiciones dependen de tu ubicación. Escríbenos por WhatsApp y te explicamos cómo enviarlo.</p>
         </details>
@@ -573,7 +604,7 @@
     <div class="container">
       <h2 class="section-title">¿Listo para vender tu iPhone?</h2>
       <p>Cotiza gratis, sin compromiso.</p>
-      <a href="#cotizar" class="btn btn-primary">Cotizar mi iPhone</a>
+      <a href="#cotizar" class="btn btn-primary" data-evento="click_cotizar" data-ubicacion="cierre">Cotizar mi iPhone</a>
     </div>
   </section>
 
@@ -595,8 +626,8 @@
         <h3>Contacto</h3>
         <address>
           <p>Calle 160 # 60-07, Bogotá</p>
-          <p>WhatsApp: <a href="https://wa.me/573046486740">304&nbsp;648&nbsp;6740</a></p>
-          <p>Línea móvil: <a href="tel:+573015649192">301&nbsp;564&nbsp;9192</a></p>
+          <p>WhatsApp: <a href="https://wa.me/573046486740" data-evento="click_whatsapp_contacto" data-ubicacion="footer">304&nbsp;648&nbsp;6740</a></p>
+          <p>Línea móvil: <a href="tel:+573015649192" data-evento="click_llamada" data-ubicacion="footer">301&nbsp;564&nbsp;9192</a></p>
           <p>Horario: lunes a sábado, 9 a.&nbsp;m. – 7 p.&nbsp;m.</p>
           <p>Email: <a href="mailto:contacto@doctorrayo.com">contacto@doctorrayo.com</a></p>
         </address>
@@ -673,17 +704,27 @@
       const detalleRep = reparado === 'Sí' ? ` (${document.getElementById('detalleReparacion').value || 'sin detalles'})` : '';
       const estado = document.querySelector('input[name="estado"]:checked').value;
       const accion = document.querySelector('input[name="accion"]:checked').value;
+      const zona = document.getElementById('zona').value;
 
       const intro = accion === 'Plan retoma' ? 'me interesa el plan retoma con mi iPhone' : 'quiero vender mi iPhone';
       const mensaje = `¡Hola Doctor Rayo! Soy ${nombre} y ${intro} (web):\n\n` +
+                      `📍 *Zona:* ${zona}\n` +
                       `📱 *Modelo:* ${modelo}\n` +
                       `💾 *Capacidad:* ${capacidad}\n` +
                       `🔋 *Batería:* ${bateria}\n` +
                       `✨ *Estado:* ${estado}\n` +
                       `🛠️ *Reparado:* ${reparado}${detalleRep}\n\n` +
-                      `Quedo atento a la oferta para enviarles fotos.`;
+                      `Quedo atento a la oferta. Puedo enviarles capturas del equipo si las necesitan.`;
 
-      window.location.href = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      // El botón de respaldo lleva el mismo mensaje completo, por si la redirección no funciona
+      document.getElementById('waRespaldoLink').href = urlWhatsApp;
+      window.location.href = urlWhatsApp;
+      // Si a los 3 segundos la persona sigue en la página (o vuelve sin enviar), se muestra el respaldo
+      setTimeout(() => {
+        document.getElementById('loaderState').classList.remove('active');
+        document.getElementById('waRespaldo').style.display = 'block';
+      }, 3000);
     }
 
     document.getElementById('cotizadorForm').addEventListener('submit', (e) => {
@@ -693,21 +734,36 @@
       const okNombre = marcar('nombreCliente', document.getElementById('nombreCliente').value.trim() !== '');
       const bat = document.getElementById('bateriaNum').value;
       const okBat = bat ? marcar('bateriaNum', bat >= 1 && bat <= 100) : marcar('bateriaNum', true);
-      if (!okModelo || !okNombre || !okBat) {
-        document.querySelector('.campo-error').focus();
+      const okZona = marcar('zona', document.getElementById('zona').value !== '');
+      if (!okModelo || !okNombre || !okBat || !okZona) {
+        const primerError = document.querySelector('.campo-error');
+        primerError.focus();
+        primerError.scrollIntoView({ behavior: 'smooth', block: 'center' });
         return;
       }
 
       // --- CONVERSIÓN GOOGLE ADS / ANALYTICS: MISMO EVENTO Y PARÁMETROS DE SIEMPRE ---
       gtag('event', 'generate_lead_whatsapp', {
         'event_category': 'Leads',
-        'event_label': 'Formulario de Venta Completado'
+        'event_label': 'Formulario de Venta Completado',
+        // Datos extra solo para Analytics (no cambian la conversión de Ads)
+        'zona': document.getElementById('zona').value,
+        'accion': document.querySelector('input[name="accion"]:checked').value,
+        'modelo': document.getElementById('modelo').value
       });
 
       document.getElementById('camposForm').style.display = 'none';
       document.getElementById('formActions').style.display = 'none';
       document.getElementById('loaderState').classList.add('active');
       setTimeout(enviarWhatsApp, 1500);
+    });
+
+    // Botones y enlaces con data-evento: cada clic se registra en Analytics con su ubicación.
+    // Ninguno de estos eventos se marca como evento clave ni se importa a Ads.
+    document.querySelectorAll('[data-evento]').forEach(el => {
+      el.addEventListener('click', () => {
+        gtag('event', el.dataset.evento, { 'ubicacion': el.dataset.ubicacion || '' });
+      });
     });
 
     // WhatsApp flotante: evento aparte para saber cuántos lo usan (NO marcar como evento clave)
